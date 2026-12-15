@@ -603,9 +603,9 @@ footer .wrap{padding-block:22px;display:flex;justify-content:space-between;gap:1
     <div class="wrap">
       <div class="head"><p class="eyebrow">Travel</p><h2>Places.</h2><p>Where I've been so far. Drag the globe to spin it, or pick a country.</p></div>
       <div class="places">
-        <canvas id="globe" role="img" aria-label="Rotating globe with visited countries highlighted: India, United States, Singapore, Malaysia, Indonesia and Canada"></canvas>
+        <canvas id="globe" role="img" aria-label="Rotating globe with visited countries highlighted: India, United States, Singapore, Malaysia, Indonesia, Canada, Germany and Austria"></canvas>
         <div>
-          <div class="pl-stat"><b id="pl-count">6</b>countries across <span id="pl-cont">2</span> continents</div>
+          <div class="pl-stat"><b id="pl-count">8</b>countries across <span id="pl-cont">3</span> continents</div>
           <ul class="pl-list" id="pl-list"></ul>
         </div>
       </div>
@@ -810,7 +810,7 @@ const KB = [
   { id: "review", q: ["reviewer", "reviewing service", "program committee", "academic service"], a: "He has reviewed for the NeurIPS 2026 IAB and Verify-Agents workshops and the ICML 2026 FAGEN workshop." },
   { id: "reading", q: ["what is he reading", "current book", "reading list", "favorite books", "paper he is reading"], a: "Right now: the Meta² paper on online harness evolution for long-horizon agents, and The Law of the Sublime by Robert Greene." },
   { id: "photo", q: ["photography", "photos camera", "hobbies", "what does he do for fun", "free time hiking mountains"], a: "Off hours he photographs mountains, coastlines and cities, with a lot of Mount Rainier at golden hour and blue hour. There are 17 shots in the Photography section." },
-  { id: "travel", q: ["travel", "countries visited", "where has he traveled", "visited trip vacation", "places trips", "india usa canada", "singapore malaysia indonesia", "been to country abroad"], a: "Six countries so far: India, the United States, Canada, Singapore, Malaysia and Indonesia. Spin the globe in Places to see them." },
+  { id: "travel", q: ["travel", "countries visited", "europe germany austria", "where has he traveled", "visited trip vacation", "places trips", "india usa canada", "singapore malaysia indonesia", "been to country abroad"], a: "Eight countries so far: India, the United States, Canada, Singapore, Malaysia, Indonesia, Germany and Austria. Spin the globe in Places to see them." },
   { id: "loc", q: ["where is he based", "where is he", "location", "where does he live", "which city seattle"], a: "He's based in Seattle, WA." },
   { id: "contact", q: ["contact", "email", "email address mail", "how to reach him", "get in touch", "collaborate hire talk"], a: "Email laksh.edu@gmail.com, or tap Copy email at the top. He's happy to talk about agent reliability, post-training and research collaborations." },
   { id: "links", q: ["linkedin", "github", "social links", "profiles online", "twitter"], a: "LinkedIn: linkedin.com/in/lakshadvani. GitHub: github.com/lakshadvani. Google Scholar is linked under his name at the top." },
@@ -1048,7 +1048,9 @@ const LIMIT = 86;
     { id: "702", name: "Singapore", reg: "Asia", c: [103.82, 1.35], dot: true },
     { id: "458", name: "Malaysia", reg: "Asia", c: [102, 4] },
     { id: "360", name: "Indonesia", reg: "Asia", c: [117, -2] },
-    { id: "124", name: "Canada", reg: "North America", c: [-100, 58] }
+    { id: "124", name: "Canada", reg: "North America", c: [-100, 58] },
+    { id: "276", name: "Germany", reg: "Europe", c: [10.4, 51.1] },
+    { id: "040", name: "Austria", reg: "Europe", c: [14.5, 47.5] }
   ];
   const list = document.getElementById("pl-list"), cv = document.getElementById("globe");
   document.getElementById("pl-count").textContent = PLACES.length;
